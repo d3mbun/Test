@@ -1,0 +1,21 @@
+# --- Mặc định: tất cả file text trong repo dùng LF ---
+* text=auto eol=lf
+
+# --- Binary files (không convert line ending) ---
+*.so   binary
+*.cpf  binary
+
+# --- Executables (file build ra, không có đuôi mở rộng) ---
+Login        binary
+Server       binary
+ShareMemory  binary
+smtool       binary
+World        binary
+
+# --- Scripts (bắt buộc LF để chạy trên Linux) ---
+*.sh     text eol=lf
+*.lua    text eol=lf
+Billing  text eol=lf
+run      text eol=lf
+shm      text eol=lf
+stop     text eol=lf
